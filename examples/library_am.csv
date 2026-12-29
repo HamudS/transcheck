@@ -1,0 +1,5 @@
+id,source,target
+welcome,"Welcome, {name}!",እንኳን ደህና መጡ፣ {name}!
+loan,Return the book in 3 days.,መጽሐፉን በ፫ ቀናት ውስጥ ይመልሱ።
+books,"The library has 2,019 books.",ቤተ መጻሕፍቱ ፳፻፱ መጻሕፍት አሉት።
+thanks,Thank you.,አመሰግናለሁ፡፡

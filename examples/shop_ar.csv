@@ -1,0 +1,9 @@
+id,source,target
+delivery,Your order arrives in 3 days.,يصل طلبك خلال ٣ أيام.
+code,Your code is {code}.,رمزك هو {الرمز}.
+payment,Pay 250 riyals by Sunday.,ادفع ٢٠٥ ريالات قبل يوم الأحد.
+help,Do you need help?,هل تحتاج إلى مساعدة?
+save,Save changes,Save changes
+contact,Contact us,
+cancel_order,Cancel,إلغاء
+cancel_form,Cancel,إلغاء الأمر
